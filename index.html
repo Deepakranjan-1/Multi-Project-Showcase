@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | DEEPAK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">AURA | DEEPAK</div>
+        <nav class="main-nav">
+            <a href="#" class="nav-link active" data-target="portfolio">Portfolio</a>
+            <a href="#" class="nav-link" data-target="todo-app">To-Do App</a>
+            <a href="#" class="nav-link" data-target="product-store">Product Store</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="portfolio" class="page-section active">
+            <div class="hero-section">
+                <h1>DEEPAK RANJAN SAHOO</h1>
+                <p>Full-Stack Developer & AI/ML Enthusiast</p>
+                <a href="https://www.linkedin.com/in/deepak-ranjan-sahoo-840180341/" class="cta-button">Let's Connect</a>
+            </div>
+
+            <section id="about" class="portfolio-content-section hidden-scroll">
+                <h2>About Me</h2>
+                <p>Full Stack Developer with experience in building scalable web applications using HTML, CSS, JavaScript,
+                   React, Node.js, Python, and MongoDB/SQL. Passionate about AI/ML, with a focus on integrating intelligent, 
+                   data-driven features into modern applications. Agile team player with strong problem-solving skills and 
+                   a drive for continuous learning.</p>
+            </section>
+
+            <section id="projects" class="portfolio-content-section hidden-scroll">
+                <h2>My Projects</h2>
+                <div class="project-grid">
+                <a href="https://github.com/Deepakranjan-1/Simple-Calculator.git" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <h3>Project One</h3>
+                    <p>A Simple Calculator.</p>
+                </a>
+                <a href="https://github.com/Deepakranjan-1/AURA-ECommerce.git" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <h3>Project Two</h3>
+                    <p>An AURA E-Commerce Webpage.</p>
+                </a>
+                <a href="https://github.com/Deepakranjan-1/Connect-Four-Game.git" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <h3>Project Three</h3>
+                    <p>A Simple Connect Four Game.</p>
+                </a>
+            </div>
+            </section>
+
+            <section id="certificates" class="portfolio-content-section hidden-scroll">
+                <h2>My Certificates</h2>
+                <div class="certificates-grid">
+                    <div class="certificates-card">
+                        <h3>Certificate One</h3>
+                        <p>Introduction to Generative AI.</p>
+                    </div>
+                    <div class="certificates-card">
+                        <h3>Certificate Two</h3>
+                        <p>Introduction to Machine Learning with Python.</p>
+                    </div>
+                    <div class="certificates-card">
+                        <h3>Certificate Three</h3>
+                        <p>GitHub copilot with python creating Text Games.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="portfolio-content-section hidden-scroll">
+                <h2>Get In Touch</h2>
+                <p>Have a project in mind? I'd love to hear from you. Reach out via email!</p>
+                <a href="mailto:deepakkranjan.s@gmail.com" class="cta-button">Get in Touch</a>
+            </section>
+        </section>
+
+        <section id="todo-app" class="page-section">
+            <div class="todo-container">
+                <h1>My Tasks</h1>
+                <p class="subtitle">All tasks are saved in your browser's local storage.</p>
+                <form id="todo-form">
+                    <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off" required>
+                    <button type="submit" class="cta-button">+</button>
+                </form>
+                <ul id="todo-list">
+                    </ul>
+            </div>
+        </section>
+
+        <section id="product-store" class="page-section">
+            <div class="store-layout">
+                <aside class="filters">
+                    <h2>Filters</h2>
+                    <div class="filter-group">
+                        <label for="search-bar">Search Product</label>
+                        <input type="search" id="search-bar" placeholder="e.g. Gaming Headset">
+                    </div>
+                    <div class="filter-group">
+                        <label for="category-filter">Category</label>
+                        <select id="category-filter">
+                            <option value="all">All</option>
+                            <option value="Electronics">Electronics</option>
+                            <option value="Furniture">Furniture</option>
+                            <option value="Apparel">Apparel</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="price-sort">Sort by Price</label>
+                        <select id="price-sort">
+                            <option value="default">Default</option>
+                            <option value="asc">Low to High</option>
+                            <option value="desc">High to Low</option>
+                        </select>
+                    </div>
+                </aside>
+            
+                <div class="product-grid-container">
+                  <div class="product-grid" id="product-grid">
+                      </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <template id="product-card-template">
+        <div class="product-card store-card">
+            <img class="product-image" src="" alt="Product Image">
+            <h3 class="product-name">Product Name</h3>
+            <p class="product-category">Category</p>
+            <div class="product-footer">
+                <span class="product-price">$Price</span>
+                <button class="cta-button">Add to Cart</button>
+            </div>
+        </div>
+    </template>
+    
+    <script src="script.js"></script>
+</body>
+</html>
